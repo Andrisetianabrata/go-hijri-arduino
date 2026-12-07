@@ -4,6 +4,20 @@ All notable changes to this library are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-07
+
+Packaging only, no code change.
+
+### Changed
+
+- `library.json` puts Andrisetianabrata first in `authors`. The PlatformIO
+  Registry shows "by" from the first entry, so 1.0.0 was credited to Radhi
+  Fadlillah even though he wrote the original Go package. He stays second and
+  the README, `LICENSE`, and `library.properties` still credit him.
+- Added `headers` to `library.json` so the registry lists `GoHijri.h`.
+- README documents the PlatformIO Registry install and drops the "once the
+  registry entry is merged" wording.
+
 ## [1.0.0] - 2026-12-07
 
 First public release of the C++ / Arduino port.

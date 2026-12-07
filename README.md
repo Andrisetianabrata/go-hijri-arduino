@@ -47,11 +47,10 @@ Leap-year patterns for the arithmetic calendar:
 
 ### Arduino Library Manager
 
-GoHijri is packaged for the Arduino Library Manager index: `library.properties`
-sits at the repository root, releases are tagged with semantic versions, and the
-repository is checked with `arduino-lint`. Once the registry entry is merged it
-can be installed from **Sketch → Include Library → Manage Libraries…** by
-searching for `GoHijri`.
+GoHijri is registered with the Arduino Library Manager. Install it from
+**Sketch → Include Library → Manage Libraries…** by searching for `GoHijri`.
+If it does not show up yet, the indexer has not picked up the latest release;
+that usually takes under an hour and never more than a day.
 
 ### Manual install
 
@@ -68,7 +67,13 @@ Restart the IDE afterwards.
 
 ### PlatformIO
 
-Add the repository as a dependency in `platformio.ini`:
+From the [PlatformIO Registry](https://registry.platformio.org/libraries/bratas/GoHijri):
+
+```ini
+lib_deps = bratas/GoHijri@^1.0.1
+```
+
+Or straight from this repository, which works without the registry:
 
 ```ini
 lib_deps = https://github.com/Andrisetianabrata/go-hijri-arduino.git
