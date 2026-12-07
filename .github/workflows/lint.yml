@@ -1,0 +1,22 @@
+name: Arduino Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: arduino/arduino-lint-action@v2
+        with:
+          compliance: strict
+          recursive: true
+          token: ${{ secrets.GITHUB_TOKEN }}

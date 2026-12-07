@@ -1,0 +1,43 @@
+{
+  "name": "GoHijri",
+  "version": "1.0.0",
+  "description": "Gregorian, arithmetic Hijri, and Umm al-Qura date conversion for Arduino, ESP32, and ESP8266.",
+  "keywords": [
+    "hijri",
+    "hijrah",
+    "islamic",
+    "calendar",
+    "umm al-qura",
+    "gregorian",
+    "date",
+    "conversion",
+    "ramadan"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Radhi Fadlillah",
+      "url": "https://github.com/hablullah",
+      "maintainer": false
+    },
+    {
+      "name": "Andrisetianabrata",
+      "url": "https://github.com/Andrisetianabrata",
+      "maintainer": true
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Andrisetianabrata/go-hijri-arduino.git"
+  },
+  "homepage": "https://github.com/Andrisetianabrata/go-hijri-arduino",
+  "frameworks": "*",
+  "platforms": "*",
+  "export": {
+    "exclude": [
+      "test",
+      "tools",
+      ".github"
+    ]
+  }
+}
